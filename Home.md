@@ -13,9 +13,9 @@ The services share code via the Common project. Currently that is provided local
 
 # Explore
 
-- Features and Functionality
-- Technology
-- Architecture
-- Testing
-- Deployment
+- [[Features and Functionality|Features-and-Functionality]]
+- [[Technology|Technology]]
+- [[Architecture|Architecture]]
+- [[Testing|Testing]]
+- [[Deployment|Deployment]]
 
