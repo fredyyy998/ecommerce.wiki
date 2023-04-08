@@ -1,0 +1,27 @@
+// TBD how to access each feature
+
+1. Kunde registriert sich
+2. Kunde loggt sich ein
+3. Kunde editiert sein Profil
+	- Adresse
+	-  Zahlungsdaten
+	-  persönliche Daten (Name, Email, Geburtsdatum)
+4. Kunde sucht nach Produkt
+5. Kunde schaut Produkt-Details an
+6. Kunde packt Produkt in Warenkorb
+	-   Produkt im Lager reserviert
+7. Kunde erhöht Anzahl im Warenkorb
+8. Kunde löscht Produkt aus Warenkorb
+9. Kunde lässt den Warenkorb anzeigen
+10.  Kunde kauft Inhalt des Warenkorbs
+11.  Kunde gibt Zahlungsdaten ein (oder lädt aus dem Profil)
+12.  Kunde gibt Addressdaten ein (oder lädt aus dem Profil)
+13.  Kunde bestätigt Kauf zu den gewählten Bedingungen
+	-   dann Auftrag ans Fulfillment, Ware zu verpacken und Nachricht an Logistik-Partner, Ausbuchen aus Lager
+14.  Kunde wartet zu lange, Timeout im Warenkorb
+	-   Reservierung wird zurückgenommen
+15.  Sachbearbeiter kontrolliert Umsatzzahlen
+16.  Sachbearbeiter kontrolliert Bestände im Lager und
+	-   bestellt nach / reduziert / erhöht Bestände
+17.  Sachbearbeiter fügt neues Produkt hinzu
+	-   ändert / löscht
