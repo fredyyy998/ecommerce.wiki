@@ -1,3 +1,7 @@
+This page covers the features and functionality of the ecommerce application and assumes the project is already ready to run.
+
+
+
 // TBD how to access each feature
 
 1. Kunde registriert sich
