@@ -68,3 +68,13 @@ There are also some important features running in the background:
 | Readd product stock when order is canceled | Inventory Service |
 
 # All applications and services
+
+- Microservices
+   - Inventory service: http://localhost:8080
+   - Account service: http://localhost:8081
+   - ShoppingCart service: http://localhost:8082
+   - Fulfillment service: http://localhost:8083
+
+- Infrastructure
+   - Postgres Database: localhost:5432
+   - Kafka: localhost:19092
