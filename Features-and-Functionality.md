@@ -32,6 +32,7 @@ Find further informations about swagger [here](https://swagger.io/)
 
 # Feature List
 
+This is a short overview of all features the user can execute via the api:
 
 | Feature | Service | Endpoint | Frontend Url|
 |---------|---------|----------|-------------|
@@ -46,28 +47,24 @@ Find further informations about swagger [here](https://swagger.io/)
 | Customer removes product from cart | Shopping Cart Service | DELETE /api/ShoppingCart/{productId} | TBD |
 | Customer view cart | Shopping Cart Service | GET /api/ShoppingCart | TBD |
 | Customer checks out cart | Shopping Cart Service | PATCH /api/ShoppingCart/state/ckeckout |
-| Admin edit product informations | Inventory Service | PATCH /api/ProductManagement/{id} | TBD |
+| Customer pays order (Just some blackbox feature for now) | Fulfillment Service | PUT /api/Orders/{orderId}/state/pay |
+| Customer cancels order | Fulfillment Service | PUT /api/Orders/{orderId}/state/cancel |
+| Adminsitrator ships order | Fulfillment Service | PUT /api/OrderManagement/{orderId}/state/ship
+| Adminsitrator  views revenue | TBD | TBD | TBD |
+| Adminsitrator edit product informations | Inventory Service | PATCH /api/ProductManagement/{id} | TBD |
+| Adminsitrator adds stock | Inventory Service | PUT /api/ProductManagement/{id}/stock/add | TBD |
+| Adminsitrator removes stock | Inventory Service | PUT /api/ProductManagement/{id}/stock/add | TBD |
+| Adminsitrator adds new product| Inventory Service | POST /api/ProductManagement | TBD |
+| Adminsitrator deletes product | Inventory Service | DELETE /api/ProductManagement/{id} | TBD |
 
+There are also some important features running in the background:
 
-
-// TBD how to access each feature
-
-6. Kunde packt Produkt in Warenkorb
-	-   Produkt im Lager reserviert
-7. Kunde erhöht Anzahl im Warenkorb
-8. Kunde löscht Produkt aus Warenkorb
-9. Kunde lässt den Warenkorb anzeigen
-10.  Kunde kauft Inhalt des Warenkorbs
-11.  Kunde gibt Zahlungsdaten ein (oder lädt aus dem Profil)
-12.  Kunde gibt Addressdaten ein (oder lädt aus dem Profil)
-13.  Kunde bestätigt Kauf zu den gewählten Bedingungen
-	-   dann Auftrag ans Fulfillment, Ware zu verpacken und Nachricht an Logistik-Partner, Ausbuchen aus Lager
-14.  Kunde wartet zu lange, Timeout im Warenkorb
-	-   Reservierung wird zurückgenommen
-15.  Sachbearbeiter kontrolliert Umsatzzahlen
-16.  Sachbearbeiter kontrolliert Bestände im Lager und
-	-   bestellt nach / reduziert / erhöht Bestände
-17.  Sachbearbeiter fügt neues Produkt hinzu
-	-   ändert / löscht
+| Feature | Service |
+|---------|---------|
+| Reservate products when put in shopping cart | Shopping Cart Service |
+| Remove products reservation when product is removed from shopping cart | Shopping Cart Service |
+| Timeout shopping cart and remove reservation | Shopping Cart Service |
+| Remove product stock when products shopping cart is ckecked out | Inventory Service |
+| Readd product stock when order is canceled | Inventory Service |
 
 # All applications and services
