@@ -7,7 +7,8 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
 # Getting Started
 
 1. [Install Docker](https://docs.docker.com/get-docker/)
-2. Reference the Common Nuget Package of the Project in the NuGet.Config. How to add a new source to the NuGet.Config (https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-add-source). Either do:
+2. [Install DontNet CLI](https://learn.microsoft.com/de-de/dotnet/core/tools/)
+3. Reference the Common Nuget Package of the Project in the NuGet.Config. How to add a new source to the NuGet.Config (https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-add-source). Either do:
 
    1. Add the github nuget repository https://nuget.pkg.github.com/fredyyy998/index.json in your NuGet.Config
 
@@ -16,15 +17,26 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
    1. Build the package by yourself and pack the project with `dotnet pack -o {direcotry path}`
    2. Reference the local package directory in your NuGet.Config
 
-3. Run `docker-compose up` in the project root to start the docker container providing a postgres database, the infrastructure for Apache Kafka and each web service in a seperate container.
+4. Setup the database (this hepefully wont be necessary soon)
+   1. [Install DotNet EF Core Tools](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install)
+   2. Run `docker-compose up db` to start the database separately.
+   3. Go into each service Web project (e.g `cd src/Services/Account/Account.Web`)
+   4. Run `dotnet ef database update`
+   5. Repeat the last two steps for each service
+   6. Run `docker-compose down`
 
-4. When each container is running the services should be accessible:
+4. Run `docker-compose up` in the project root to start the docker container providing a postgres database, the infrastructure for Apache Kafka and each web service in a seperate container.
+
+5. When each container is running the services should be accessible:
    - Inventory: http://localhost:8080
    - Account: http://localhost:8081
    - ShoppingCart: http://localhost:8082
    - Fulfillment: http://localhost:8083
 
+
+
 Note: Each service has a swagger.json that is accessible via ``<serviceUrl>/swagger/index.html``
+
 # Explore
 
 - [[Features and Functionality|Features-and-Functionality]]
