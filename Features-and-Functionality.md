@@ -17,6 +17,19 @@ Each service automatically creates a Swagger UI. You should find the Swagger UI 
 
 ![image](https://user-images.githubusercontent.com/52490308/233374227-750f696b-44f2-4f4e-abb4-e07372b4e435.png)
 
+To test the Endpoints:
+1. Click on `/api/authentication/register`
+2. Click `Try it out`
+3. _Optionally_ change the POST body data
+4. Click `Execute`
+
+Then swagger makes a request to the endpoint and you should see a similar result like the following. There you can see the response.
+
+![image](https://user-images.githubusercontent.com/52490308/233375964-f167e153-3f73-4405-bfa8-52fef8a50f52.png)
+
+
+Find further informations about swagger [here](https://swagger.io/)
+
 # Feature List
 
 // TBD how to access each feature
