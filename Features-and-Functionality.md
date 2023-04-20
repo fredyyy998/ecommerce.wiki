@@ -13,7 +13,7 @@ The Web ui is build in a seperate project that can be found [here](https://githu
 
 # Swagger UI
 
-Each service automatically creates a swagger ui. You should find the Swagger UI page for each service at `<serviceUrl>/swagger/index.html`. The Swagger UI allowes you test the services Web API Endpoints.
+Each service automatically creates a Swagger UI. You should find the Swagger UI page for each service at `<serviceUrl>/swagger/index.html`. The Swagger UI allowes you test the services Web API Endpoints.
 
 ![image](https://user-images.githubusercontent.com/52490308/233374227-750f696b-44f2-4f4e-abb4-e07372b4e435.png)
 
