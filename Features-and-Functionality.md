@@ -1,6 +1,19 @@
 This page covers the features and functionality of the ecommerce application and assumes the project is already ready to run.
 
+## Content
+- [Web UI](#Web-UI)
+- [Swagger UI](#Swagger-UI)
+- [Feature List](#Feature-List)
+- [All applications and services](#All-applications-and-services)
 
+# Web Ui
+The Web ui is build in a seperate project that can be found [here](https://github.com/fredyyy998/ecommerce-frontend). That project is not necessary.
+
+// TBD add some text how to use and where to find the main feature.
+
+# Swagger UI
+
+# Feature List
 
 // TBD how to access each feature
 
@@ -29,3 +42,5 @@ This page covers the features and functionality of the ecommerce application and
 	-   bestellt nach / reduziert / erhöht Bestände
 17.  Sachbearbeiter fügt neues Produkt hinzu
 	-   ändert / löscht
+
+# All applications and services
