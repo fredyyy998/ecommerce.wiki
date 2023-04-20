@@ -40,12 +40,18 @@ Find further informations about swagger [here](https://swagger.io/)
 | Customer views profile data | Account Service | GET /api/CustomerProfile |TBD |
 | Customer edits Profile data | Account Service | PUT /api/CustomerProfile | TBD |
 | Customer deletes Profile/Account | Account Service |  DELETE /api/CustomerProfile | TBD |
+| Customer searches for products | Inventory Service | GET /api/Products | TBD |
+| Customer views single product | Inventory Service | TBD | TBD |
+| Customer adds product to cart| Shopping Cart Service | PUT /api/ShoppingCart/items/{productId} | TBD |
+| Customer removes product from cart | Shopping Cart Service | DELETE /api/ShoppingCart/{productId} | TBD |
+| Customer view cart | Shopping Cart Service | GET /api/ShoppingCart | TBD |
+| Customer checks out cart | Shopping Cart Service | PATCH /api/ShoppingCart/state/ckeckout |
+| Admin edit product informations | Inventory Service | PATCH /api/ProductManagement/{id} | TBD |
+
 
 
 // TBD how to access each feature
 
-4. Kunde sucht nach Produkt
-5. Kunde schaut Produkt-Details an
 6. Kunde packt Produkt in Warenkorb
 	-   Produkt im Lager reserviert
 7. Kunde erhöht Anzahl im Warenkorb
