@@ -32,14 +32,18 @@ Find further informations about swagger [here](https://swagger.io/)
 
 # Feature List
 
+
+| Feature | Service | Endpoint | Frontend Url|
+|---------|---------|----------|-------------|
+| Customer registers new account | Account Service | POST /api/Authentication/register| TBD |
+| Customer loggs into Account | Account Service | POST/api/Authentication/login | TBD |
+| Customer views profile data | Account Service | GET /api/CustomerProfile |TBD |
+| Customer edits Profile data | Account Service | PUT /api/CustomerProfile | TBD |
+| Customer deletes Profile/Account | Account Service |  DELETE /api/CustomerProfile | TBD |
+
+
 // TBD how to access each feature
 
-1. Kunde registriert sich
-2. Kunde loggt sich ein
-3. Kunde editiert sein Profil
-	- Adresse
-	-  Zahlungsdaten
-	-  persönliche Daten (Name, Email, Geburtsdatum)
 4. Kunde sucht nach Produkt
 5. Kunde schaut Produkt-Details an
 6. Kunde packt Produkt in Warenkorb
