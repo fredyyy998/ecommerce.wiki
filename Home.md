@@ -4,7 +4,8 @@ E-Commerce Project based on microservice architecture build with .net
 
 # Getting Started
 
-1. Reference the Common Nuget Package of the Project in the NuGet.Config. How to add a new source to the NuGet.Config (https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-add-source). Either do:
+1. [Install Docker](https://docs.docker.com/get-docker/)
+2. Reference the Common Nuget Package of the Project in the NuGet.Config. How to add a new source to the NuGet.Config (https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-add-source). Either do:
 
    1. Add the github nuget repository https://nuget.pkg.github.com/fredyyy998/index.json in your NuGet.Config
 
@@ -13,7 +14,13 @@ E-Commerce Project based on microservice architecture build with .net
    1. Build the package by yourself and pack the project with `dotnet pack -o {direcotry path}`
    2. Reference the local package directory in your NuGet.Config
 
-2. Run `docker-compose up` in the project root to start the docker container providing a postgres database, the infrastructure for Apache Kafka and each web service in a seperate container.
+3. Run `docker-compose up` in the project root to start the docker container providing a postgres database, the infrastructure for Apache Kafka and each web service in a seperate container.
+
+4. When each container is running the services should be accessible:
+- Inventory: http://localhost:8080
+- Account: http://localhost:8081
+- ShoppingCart: http://localhost:8082
+- Fulfillment: http://localhost:8083
 
 
 # Explore
