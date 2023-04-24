@@ -50,7 +50,7 @@ This is a short overview of all features the user can execute via the api:
 | Customer pays order (Just some blackbox feature for now) | Fulfillment Service | PUT /api/Orders/{orderId}/state/pay |
 | Customer cancels order | Fulfillment Service | PUT /api/Orders/{orderId}/state/cancel |
 | Adminsitrator ships order | Fulfillment Service | PUT /api/OrderManagement/{orderId}/state/ship
-| Adminsitrator  views revenue | TBD | TBD | TBD |
+| Adminsitrator  views revenue | Fulfillment| GET /api/revenue | TBD |
 | Adminsitrator edit product informations | Inventory Service | PATCH /api/ProductManagement/{id} | TBD |
 | Adminsitrator adds stock | Inventory Service | PUT /api/ProductManagement/{id}/stock/add | TBD |
 | Adminsitrator removes stock | Inventory Service | PUT /api/ProductManagement/{id}/stock/add | TBD |
