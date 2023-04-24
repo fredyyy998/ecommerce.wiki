@@ -28,11 +28,11 @@ Note:
 
 There is no way to exclude one specific file from the compose startup.
 
-## Docker in Development
-
-Docker helps
-
 ## Postgres
+
+PostgreSQL is a powerful, open source object-relational database. It offers data storage and scalability, with support for various programming languages and platforms.
+
+In this project it is used in every service as data storage. To save performance in development there is only one postgres instances, with all databases, in the docker startup. For deployment it would be recommended to have own instance for each service. 
 
 ## Apache Kafka
 
