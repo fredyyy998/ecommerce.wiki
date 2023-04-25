@@ -5,7 +5,6 @@ Find a short introduction which software was used, how and why.
 1. [Docker](#Docker)
 2. [Postgres](#Postgres)
 3. [Apache Kafka](#Apache-Kafka)
-4. [Microsoft .net](#Microsoft--net)
 
 ---
 
@@ -78,5 +77,3 @@ The keys and messages that will be published are the following:
 | fulfillment | administrator-shipped-order | { OrderId: string, BuyerId: string, ShippedAt: string } |
 | | order-cancelled | { OrderId: string, BuyerId: string, Items: { ProductId: string, Name: string, Price { GrossPrice: number, NetPrice: number, Tax: number, Currency: string }, Quantity: number, TotalPrice: { GrossPrice: number, NetPrice: number, Tax: number, Currency: string }}[]} |
 
-
-## Microsoft .net
