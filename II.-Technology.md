@@ -15,7 +15,7 @@ Docker is a platform for creating, and running applications in containers. Conta
 
 In this projcect docker is used mainly to provide the infrastructure. But it can also be used to start the complete applicaiton i a containerized environment.
 
-## Docker in Development
+### Docker in Development
 
 For development it is recomended to start atleast the infrastructure container (zookeeper, kafka and db). The infrastructure container can be started with `docker-compose -f docker.-compose.infrastucture.yml up`. Furhter the services which are not actively being worked on can be started. Therefore run `docker.compose up <container service names to start>` and append all services that should be started. The services which are worked can then be started via the CLI or the IDE.
 
@@ -28,7 +28,7 @@ There is no way to exclude one specific file from the compose startup.
 
 ## Postgres
 
-PostgreSQL is a powerful, open source object-relational database. It offers data storage and scalability, with support for various programming languages and platforms.
+PostgreSQL is an open source object-relational database. It offers data storage and scalability, with support for various programming languages and platforms.
 
 Postgres is used as data store in all services in this project. The shopping cart service could benefit from an in-memory caching optimized database like Redis Cashe or Couchebase. Due to the shopping cart data sets limited lifespan (they are deleted 30 minutes after last update), this might be an option. It would also result in faster reads and writes. This is not implemented for reasons of simplicity, but it may be an option for the future.
 
@@ -46,5 +46,27 @@ After running the migrations of each service like explaned in the getting starte
 - ShoppingCartDev
 
 ## Apache Kafka
+
+Apache Kafka is an open-source distributed streaming platform that is made to handle real-time data. It enables fault-tolerant and scalable publishing, subscribing and soring of streams. Kafka uses key-value messages that can originate from different producers. The data can be pusblished into different topics. So called consumers can then read the different topcis.
+
+### Zookeeper
+
+To be able to run Kafka there is also the zookeeper service. Zookeeper is also developed by Apache. It serves as centralized service to manage Kafka. This is necessary since there can be multiple Kafka nodes. Then the zookeeper handles synchronization, naming, tracling each Kafka node etc.
+
+---
+
+Kafka is used in this project to facilitate communication between the services. Any service can produce messages on its topic. Any other service can then listen to the relevant messages. On startup of the kafka container it will create the following topics:
+- account
+- inventory
+- shopping-cart
+- fulfillment
+
+The keys and messages that will be published are the following:
+
+| Topic | Key | Message |
+|-------|-----|---------|
+|account|customer-registered | { CustomerId: string, Email: string, CreatedAt: string } |
+| | customer-edited | { CustomerId: string, Email: string, Address: { Street: string, City: string, Zip: string, Country: string }, PersonalInformation: { FirstName: string, LastName: string, DateOfBirth: string }, PaymentInfromation: { Address: { Street: string, City: string, Zip: string, Country: string } }, CreatedAt: string, UpdatedAt: string } |
+
 
 ## Microsoft .net
