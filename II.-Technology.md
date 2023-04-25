@@ -75,6 +75,8 @@ The keys and messages that will be published are the following:
 | | customer-changed-product-quantity-in-cart | { ShoppingCartId: string, Product: { Id: string, Name:string, Description: string, Price: { GrossPrice: number, NetPrice: number, SalesTax: number, CurrencyCode: string } }, NewQuantity: number } |
 | | customer-ordered-shopping-cart | { ShoppingCartId: string, CustomerId: string, Items: { ProductId: string, Name: string, GrossPrice: number, NetPrice: number, CurrencyCode: string, Quantity: number, TotalPrice: number }[], ShoppingCartCheckout: { CustomerId: string, FirstName: string, LastName: string, Email: string, ShippingAddress: { Street: string, City: string, Zip: string, Country: string }, BillingAddress: { Street: string, City: string, Zip: string, Country: string }, CreatedAt: string, UpdatedAt: string } |
 | | shopping-cart-timed-out | { Id: string, CustomerId: string, Items: { Product: { Id: string, name: string }[],  Status: string, CreatedAt: string, UpdatedAt: string } |
+| fulfillment | administrator-shipped-order | { OrderId: string, BuyerId: string, ShippedAt: string } |
+| | order-cancelled | { OrderId: string, BuyerId: string, Items: { ProductId: string, Name: string, Price { GrossPrice: number, NetPrice: number, Tax: number, Currency: string }, Quantity: number, TotalPrice: { GrossPrice: number, NetPrice: number, Tax: number, Currency: string }}[]} |
 
 
 ## Microsoft .net
