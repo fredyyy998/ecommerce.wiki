@@ -70,7 +70,11 @@ The keys and messages that will be published are the following:
 | inventory | product-added-by-admin | { Id: string, Name: string, Desciption: string, Price: { GrossPrice: number, NetPrice: number, SalesTax: number, CurrencyCode: string }, Information: { Key: string, Value: string }[], Stock: number } |
 | | product-updated-by-admin | { Id: string, Name: string, Desciption: string, Price: { GrossPrice: number, NetPrice: number, SalesTax: number, CurrencyCode: string }, Information: { Key: string, Value: string }[], Stock: number } |
 | | product-removed-by-admin | { ProductId: string } |
-| | product-stock-updated | { ProductId: string, Stock: number } | 
+| | product-stock-updated | { ProductId: string, Stock: number } |
+| shopping-cart | customer-added-product-to-basket | { ShoppingCartId: string, Product: { Id: string, Name:string, Description: string, Price: { GrossPrice: number, NetPrice: number, SalesTax: number, CurrencyCode: string } }, Quantity: number } |
+| | customer-changed-product-quantity-in-cart | { ShoppingCartId: string, Product: { Id: string, Name:string, Description: string, Price: { GrossPrice: number, NetPrice: number, SalesTax: number, CurrencyCode: string } }, NewQuantity: number } |
+| | customer-ordered-shopping-cart | { ShoppingCartId: string, CustomerId: string, Items: { ProductId: string, Name: string, GrossPrice: number, NetPrice: number, CurrencyCode: string, Quantity: number, TotalPrice: number }[], ShoppingCartCheckout: { CustomerId: string, FirstName: string, LastName: string, Email: string, ShippingAddress: { Street: string, City: string, Zip: string, Country: string }, BillingAddress: { Street: string, City: string, Zip: string, Country: string }, CreatedAt: string, UpdatedAt: string } |
+| | shopping-cart-timed-out | { Id: string, CustomerId: string, Items: { Product: { Id: string, name: string }[],  Status: string, CreatedAt: string, UpdatedAt: string } |
 
 
 ## Microsoft .net
