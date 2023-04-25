@@ -67,6 +67,10 @@ The keys and messages that will be published are the following:
 |-------|-----|---------|
 |account|customer-registered | { CustomerId: string, Email: string, CreatedAt: string } |
 | | customer-edited | { CustomerId: string, Email: string, Address: { Street: string, City: string, Zip: string, Country: string }, PersonalInformation: { FirstName: string, LastName: string, DateOfBirth: string }, PaymentInfromation: { Address: { Street: string, City: string, Zip: string, Country: string } }, CreatedAt: string, UpdatedAt: string } |
+| inventory | product-added-by-admin | { Id: string, Name: string, Desciption: string, Price: { GrossPrice: number, NetPrice: number, SalesTax: number, CurrencyCode: string }, Information: { Key: string, Value: string }[], Stock: number } |
+| | product-updated-by-admin | { Id: string, Name: string, Desciption: string, Price: { GrossPrice: number, NetPrice: number, SalesTax: number, CurrencyCode: string }, Information: { Key: string, Value: string }[], Stock: number } |
+| | product-removed-by-admin | { ProductId: string } |
+| | product-stock-updated | { ProductId: string, Stock: number } | 
 
 
 ## Microsoft .net
