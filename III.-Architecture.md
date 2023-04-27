@@ -1,10 +1,7 @@
 # Architecture
 
 1. Overview
-2. API
-3. Database
-4. EventBus - Apache Kafka
-5. Service internal architecture
+2Service internal architecture
 
 
 # Overview
@@ -38,7 +35,3 @@
 ![image](https://user-images.githubusercontent.com/52490308/234902458-e1f232f5-16bb-4f73-9937-18aa5715cebe.png)
 
 ![image](https://user-images.githubusercontent.com/52490308/234906604-78e673a3-5a6e-47fa-a0ae-66a415b22569.png)
-
-# Database
-
-There are four postgreSQL Server databases, but they are all deployed to a single container, to keep memory requirements as low as possible. This is not a recommended approach for production deployment, where it is better to use four individual servers to keep availibility as hight as possible.

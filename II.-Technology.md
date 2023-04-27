@@ -32,7 +32,7 @@ PostgreSQL is an open source object-relational database. It offers data storage 
 Postgres is used as data store in all services in this project. The shopping cart service could benefit from an in-memory caching optimized database like Redis Cashe or Couchebase. Due to the shopping cart data sets limited lifespan (they are deleted 30 minutes after last update), this might be an option. It would also result in faster reads and writes. This is not implemented for reasons of simplicity, but it may be an option for the future.
 
 
-There is only one postgres instance, complete with all databases, in the docker startup to improve performance in development.Each service should have its own instance during deployment to increase their independence and decouple.
+There are four postgreSQL Server databases, but they are all deployed to a single container, to keep memory requirements as low as possible. This is not a recommended approach for production deployment, where it is better to use four individual servers to keep availability and decoupling as height as possible.
 
 The postgres instance that is started with `docker-compose up` or `docker-compose up db` creates the following login credentials:\
 User: postgres\
