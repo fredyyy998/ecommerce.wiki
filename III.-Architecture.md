@@ -44,3 +44,4 @@ The internal architecture of all four services is following the same patter, the
 [Image source](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures)
 
 For example on the following image, we can see the layers of the Account Service:
+![C4-E-Commerce-Page-2](https://user-images.githubusercontent.com/52490308/234962268-0705d3d7-cc8d-4107-a2cf-b7dc279be7cf.jpg)
