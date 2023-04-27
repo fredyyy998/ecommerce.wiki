@@ -57,7 +57,7 @@ This is a short overview of all features the user can execute via the api:
 | Adminsitrator adds new product| Inventory Service | POST /api/ProductManagement | TBD |
 | Adminsitrator deletes product | Inventory Service | DELETE /api/ProductManagement/{id} | TBD |
 
-* Payment is for simplicity reasons a blackbox feature. This featuer should usually not be an API endpoint, it should be handled by a payment provider. The application should then automatically validate the payment process at the payment provider.
+\* Payment is for simplicity reasons a blackbox feature. This featuer should usually not be an API endpoint, it should be handled by a payment provider. The application should then automatically validate the payment process at the payment provider.
 
 There are also some important features running in the background:
 
