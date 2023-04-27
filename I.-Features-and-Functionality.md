@@ -47,7 +47,7 @@ This is a short overview of all features the user can execute via the api:
 | Customer removes product from cart | Shopping Cart Service | DELETE /api/ShoppingCart/{productId} | TBD |
 | Customer view cart | Shopping Cart Service | GET /api/ShoppingCart | TBD |
 | Customer checks out cart | Shopping Cart Service | PATCH /api/ShoppingCart/state/ckeckout |
-| Customer pays order (Just some blackbox feature for now) | Fulfillment Service | PUT /api/Orders/{orderId}/state/pay |
+| Customer pays order* | Fulfillment Service | PUT /api/Orders/{orderId}/state/pay |
 | Customer cancels order | Fulfillment Service | PUT /api/Orders/{orderId}/state/cancel |
 | Adminsitrator ships order | Fulfillment Service | PUT /api/OrderManagement/{orderId}/state/ship
 | Adminsitrator  views revenue | Fulfillment| GET /api/revenue | TBD |
@@ -56,6 +56,8 @@ This is a short overview of all features the user can execute via the api:
 | Adminsitrator removes stock | Inventory Service | PUT /api/ProductManagement/{id}/stock/add | TBD |
 | Adminsitrator adds new product| Inventory Service | POST /api/ProductManagement | TBD |
 | Adminsitrator deletes product | Inventory Service | DELETE /api/ProductManagement/{id} | TBD |
+
+* Payment is for simplicity reasons a blackbox feature. This featuer should usually not be an API endpoint, it should be handled by a payment provider. The application should then automatically validate the payment process at the payment provider.
 
 There are also some important features running in the background:
 
