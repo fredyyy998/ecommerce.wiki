@@ -1,7 +1,7 @@
 # Architecture
 
 1. Overview
-2Service internal architecture
+2. Service internal architecture 
 
 
 # Overview
@@ -35,3 +35,12 @@
 ![image](https://user-images.githubusercontent.com/52490308/234902458-e1f232f5-16bb-4f73-9937-18aa5715cebe.png)
 
 ![image](https://user-images.githubusercontent.com/52490308/234906604-78e673a3-5a6e-47fa-a0ae-66a415b22569.png)
+
+# Service internal architecture
+
+The internal architecture of all four services is following the same patter, the Clean Architecture pattern, also known as Hexagonal or Onion Architecture. This pattern is based on the separation of concerns principle, which means that the code is separated into layers, each one with a specific responsibility.
+
+![image](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/media/image5-7.png)
+[Image source](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures)
+
+For example on the following image, we can see the layers of the Account Service:
