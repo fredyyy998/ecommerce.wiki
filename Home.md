@@ -1,6 +1,6 @@
 # Welcome to the ecommerce wiki!
 
-E-Commerce Project based on microservice architecture build with [Microsfot .net](https://dotnet.microsoft.com/en-us/). In this wiki, we will explore some furhter aspects of the project, like infrastucture, architecture and general scope of functionallity.
+E-Commerce Project based on microservice architecture build with [Microsfot .net](https://dotnet.microsoft.com/en-us/). In this wiki, we will explore some further aspects of the project, like infrastructure, architecture and general scope of functionality.
 
 The main sections of the wiki can always be accessed from the sidebar on the right side.
 
@@ -17,7 +17,7 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
    1. Build the package by yourself and pack the project with `dotnet pack -o {direcotry path}`
    2. Reference the local package directory in your NuGet.Config
 
-4. Setup the database (this hepefully wont be necessary soon)
+4. Setup the database (this hopefully wont be necessary soon)
    1. [Install DotNet EF Core Tools](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install)
    2. Run `docker-compose up db` to start the database separately.
    3. Go into each service Web project (e.g `cd src/Services/Account/Account.Web`)
@@ -32,7 +32,6 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
    - Account: http://localhost:8081
    - ShoppingCart: http://localhost:8082
    - Fulfillment: http://localhost:8083
-
 
 
 Note: Each service has a swagger.json that is accessible via ``<serviceUrl>/swagger/index.html``

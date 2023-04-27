@@ -12,11 +12,11 @@ Find a short introduction which software was used, how and why.
 
 Docker is a platform for creating, and running applications in containers. Containers are lightweight, portable, and isolated environments that can run on any system that supports Docker. Further information can be found [here](https://www.docker.com/).
 
-In this projcect docker is used mainly to provide the infrastructure. But it can also be used to start the complete applicaiton i a containerized environment.
+In this project docker is used mainly to provide the infrastructure. But it can also be used to start the complete application i a containerized environment.
 
 ### Docker in Development
 
-For development it is recomended to start atleast the infrastructure container (zookeeper, kafka and db). The infrastructure container can be started with `docker-compose -f docker.-compose.infrastucture.yml up`. Furhter the services which are not actively being worked on can be started. Therefore run `docker.compose up <container service names to start>` and append all services that should be started. The services which are worked can then be started via the CLI or the IDE.
+For development it is recommended to start latest the infrastructure container (zookeeper, kafka and db). The infrastructure container can be started with `docker-compose -f docker.-compose.infrastucture.yml up`. Furhter the services which are not actively being worked on can be started. Therefore run `docker.compose up <container service names to start>` and append all services that should be started. The services which are worked can then be started via the CLI or the IDE.
 
 Example:\
 Start everything except the Account service
@@ -38,7 +38,7 @@ The postgres instance that is started with `docker-compose up` or `docker-compos
 User: postgres\
 Password postgres
 
-After running the migrations of each service like explaned in the getting started section the following database should be created:
+After running the migrations of each service like explained in the getting started section the following database should be created:
 - AccountDev
 - InventoryDev
 - OrderDev

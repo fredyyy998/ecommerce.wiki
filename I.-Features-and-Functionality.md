@@ -7,13 +7,13 @@ This page covers the features and functionality of the ecommerce application and
 - [All applications and services](#All-applications-and-services)
 
 # Web Ui
-The Web ui is build in a seperate project that can be found [here](https://github.com/fredyyy998/ecommerce-frontend). That project is not necessary.
+The Web ui is build in a separate project that can be found [here](https://github.com/fredyyy998/ecommerce-frontend). That project is not necessary.
 
 // TBD add some text how to use and where to find the main feature.
 
 # Swagger UI
 
-Each service automatically creates a Swagger UI. You should find the Swagger UI page for each service at `<serviceUrl>/swagger/index.html`. The Swagger UI allowes you test the services Web API Endpoints.
+Each service automatically creates a Swagger UI. You should find the Swagger UI page for each service at `<serviceUrl>/swagger/index.html`. The Swagger UI allows you test the services Web API Endpoints.
 
 ![image](https://user-images.githubusercontent.com/52490308/233374227-750f696b-44f2-4f4e-abb4-e07372b4e435.png)
 
@@ -58,9 +58,9 @@ This is a short overview of all features the user can execute via the api:
 | Adminsitrator adds new product| Inventory Service | POST /api/ProductManagement | TBD |
 | Adminsitrator deletes product | Inventory Service | DELETE /api/ProductManagement/{id} | TBD |
 
-\* Payment is for simplicity reasons a blackbox feature. This featuer should usually not be an API endpoint, it should be handled by a payment provider. The application should then automatically validate the payment process at the payment provider.
+\* Payment is for simplicity reasons a blackbox feature. This feature should usually not be an API endpoint, it should be handled by a payment provider. The application should then automatically validate the payment process at the payment provider.
 
-\** Delivery is aswell a blackbox feature, with the same reasons as above.  After the order has been dispatched, a logistics service provider will usually issue the order. This would require the use of their services to track the status. For that potentially another small service could observe the commissioned logistic service provider could be observed and the parcel state could be directed into the system.
+\** Delivery is as well a blackbox feature, with the same reasons as above.  After the order has been dispatched, a logistics service provider will usually issue the order. This would require the use of their services to track the status. For that potentially another small service could observe the commissioned logistic service provider could be observed and the parcel state could be directed into the system.
 
 There are also some important features running in the background:
 
