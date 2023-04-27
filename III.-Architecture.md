@@ -11,9 +11,27 @@
 
 ## System Context
 
+![image](https://user-images.githubusercontent.com/52490308/234949911-0444e7cb-ffe9-474f-8cad-4e93285910e0.png)
+
 ## System
 
+![image](https://user-images.githubusercontent.com/52490308/234950186-be5b2ab0-9d42-4387-8f32-a95f91279906.png)
+
 ## System Components
+
+![image](https://user-images.githubusercontent.com/52490308/234951024-4a3aaa32-eef1-47cc-ad37-86e200529975.png)
+
+### Account Service
+
+![image](https://user-images.githubusercontent.com/52490308/234950306-c6250f41-4255-4882-a94a-179208a13be9.png)
+
+### Inventory Service
+
+![image](https://user-images.githubusercontent.com/52490308/234950531-9eb077c4-7367-4aff-a95b-53718643a4d2.png)
+
+### Shopping Cart Service
+
+![image](https://user-images.githubusercontent.com/52490308/234950693-c17cb8a8-adcc-4c8a-8ad6-d6e1b9f92804.png)
 
 ### Fulfillment Service
 
