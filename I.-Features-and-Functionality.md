@@ -50,6 +50,7 @@ This is a short overview of all features the user can execute via the api:
 | Customer pays order* | Fulfillment Service | PUT /api/Orders/{orderId}/state/pay |
 | Customer cancels order | Fulfillment Service | PUT /api/Orders/{orderId}/state/cancel |
 | Adminsitrator ships order | Fulfillment Service | PUT /api/OrderManagement/{orderId}/state/ship
+| Order is delivred by logistics service** | Fulfillment Service | PUT /api/OrderManagement/{orderId}/state/deliver
 | Adminsitrator  views revenue | Fulfillment| GET /api/revenue | TBD |
 | Adminsitrator edit product informations | Inventory Service | PATCH /api/ProductManagement/{id} | TBD |
 | Adminsitrator adds stock | Inventory Service | PUT /api/ProductManagement/{id}/stock/add | TBD |
@@ -58,6 +59,8 @@ This is a short overview of all features the user can execute via the api:
 | Adminsitrator deletes product | Inventory Service | DELETE /api/ProductManagement/{id} | TBD |
 
 \* Payment is for simplicity reasons a blackbox feature. This featuer should usually not be an API endpoint, it should be handled by a payment provider. The application should then automatically validate the payment process at the payment provider.
+
+\** Delivery is aswell a blackbox feature, with the same reasons as above.  After the order has been dispatched, a logistics service provider will usually issue the order. This would require the use of their services to track the status. For that potentially another small service could observe the commissioned logistic service provider could be observed and the parcel state could be directed into the system.
 
 There are also some important features running in the background:
 
