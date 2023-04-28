@@ -1,5 +1,3 @@
-# Architecture
-
 This page will cover a overview of the architecture of the project. The architecture is based on the microservice architecture pattern.
 
 
