@@ -1,8 +1,10 @@
 # Architecture
 
-1. Overview
-2. Service internal architecture 
+This page will cover a overview of the architecture of the project. The architecture is based on the microservice architecture pattern.
 
+
+1. [Overview](#Overview)
+2. [Service internal architecture](#Service-internal-architecture)
 
 # Overview
 
