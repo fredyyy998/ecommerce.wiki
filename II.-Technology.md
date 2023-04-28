@@ -25,6 +25,10 @@ Start everything except the Account service
 Note:\
 There is no way to exclude one specific file from the compose startup.
 
+The docker container architecture looks like this:\n
+<image src="https://user-images.githubusercontent.com/52490308/235147901-456b4047-5357-45ee-b6dd-c35e1e564807.png" width="970"/>
+
+
 ## Postgres
 
 PostgreSQL is an open source object-relational database. It offers data storage and scalability, with support for various programming languages and platforms.
