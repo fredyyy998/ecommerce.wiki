@@ -59,12 +59,40 @@ The method `SaveChangesAsync` in the `DbContext` class of each service is overri
 the MediatR will look for a registered event handler, which will then publish the event to Kafka. The following images will display
 that in the code:
 
+CustomerRegistedEvent added at customer registration:
+
+
+![image](https://user-images.githubusercontent.com/52490308/235167434-22a0c0e4-2e30-4be1-9ffc-33759914c505.png)
+
+
+1. Entity (Customer is saved to databse)
+2. All domain events are extracted from all saved root entities in the transaction
+3. All raised domain events are published to the mediater
+![image](https://user-images.githubusercontent.com/52490308/235168548-2361e0a3-939e-4074-a76b-12767ecee383.png)
+
+The `CustomerRegisteredEventHandler` published the event to kafka in the `Handle()` method
+![image](https://user-images.githubusercontent.com/52490308/235169221-37d83162-fe2c-450b-9c79-afd55c810597.png)
+
+
+
+
+
+
 ### Service Configuration
 
 Usually the service configuration is done in the `Program.cs` class of the .Web project. Since this can be a mess with multiple services, repository EventHandler, EventConsumer etc., this
 is done it the Configuration directory found the the .Web project of each service. The installation of the services is done in the `DependencyInjection` class from the Common.Web NuGet package.
 This class will look for all classes that implement the `IServiceInstaller` interface and call the `InstallServices` method. This way the configuration of the services can be split up
 into different topics and therefore different ServiceInstaller classes. Then the `Program.cs` will only need to call ` builder.Services.InstallServices(configuration, Assembly.GetExecutingAssembly())`
+
+Configuration of Account service:
+
+
+![image](https://user-images.githubusercontent.com/52490308/235169711-a12b85df-851c-49ef-9031-f569b08b24b0.png)
+
+
+`DependencyInjection` class, that collects all `IServiceInstallers` and executes the `InstallSercice()` method.
+![image](https://user-images.githubusercontent.com/52490308/235170015-faf69fab-9d05-42ef-9aef-1f040d46cc29.png)
 
 
 
