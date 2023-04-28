@@ -41,6 +41,7 @@ Note: Each service has a swagger.json that is accessible via ``<serviceUrl>/swag
 - [[Features and Functionality|I.-Features-and-Functionality]]
 - [[Technology|II.-Technology]]
 - [[Architecture|III.-Architecture]]
+- [[Code|IV.-Code]]
 - [[Testing|IV.-Testing]]
 - [[Deployment|V.-Deployment]]
 
