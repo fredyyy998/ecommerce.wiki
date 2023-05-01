@@ -19,10 +19,10 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
 
 4. Setup the database (this hopefully wont be necessary soon)
    1. [Install DotNet EF Core Tools](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install)
-   2. Run `docker-compose up db` to start the database separately.
+   2. Run `docker-compose up -f docker-compose.infrastructure.yml up` to start the infrastructure separately.
    3. Go into each service Web project (e.g `cd src/Services/Account/Account.Web`)
    4. Run `dotnet ef database update`
-   5. Repeat the last two steps for each service
+   5. Repeat step 3 and 4 for each service
    6. Run `docker-compose down`
 
 4. Run `docker-compose up` in the project root to start the docker container providing a postgres database, the infrastructure for Apache Kafka and each web service in a seperate container.
@@ -46,6 +46,7 @@ Notes:
 - [[Features and Functionality|I.-Features-and-Functionality]]
 - [[Technology|II.-Technology]]
 - [[Architecture|III.-Architecture]]
+- [[Code|IV.-Code]]
 - [[Testing|IV.-Testing]]
 - [[Deployment|V.-Deployment]]
 
