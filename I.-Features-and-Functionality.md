@@ -71,7 +71,15 @@ There are also some important features running in the background:
 # Web Ui
 The Web ui is build in a separate project that can be found [here](https://github.com/fredyyy998/ecommerce-frontend). That project is not necessary.
 
-// TBD add some text how to use and where to find the main feature.
+The frontend project is build with angular and is a single page application. It offers a simple user interface to interact with the backend services. The frontend is not necessary to use the backend services. The backend services can be used with any other client that can send http requests.
+It is definitely not a production ready frontend. It is just a simple frontend to test and simpler use of the backend services.
+
+The frontend startup is already setup in der `docker-compose.webui.yml` file. Simply start it with `docker-compose -f docker-compose.webui.yml up`.
+It will start all services and the frontend. The frontend is then available at `http://localhost:4200`.
+
+The pages for a normal customer should be accessible completely through ui interaction. There is also a admin area, that is only accessible when logged in as a administrator at the url `/admin`.
+
+For further information check out the frontend repository https://github.com/fredyyy998/ecommerce-frontend.
 
 # All applications and services
 
