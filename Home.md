@@ -47,6 +47,6 @@ Notes:
 - [[Technology|II.-Technology]]
 - [[Architecture|III.-Architecture]]
 - [[Code|IV.-Code]]
-- [[Testing|IV.-Testing]]
-- [[Deployment|V.-Deployment]]
+- [[Testing|V.-Testing]]
+- [[Deployment|VI.-Deployment]]
 
