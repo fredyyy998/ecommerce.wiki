@@ -33,8 +33,13 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
    - ShoppingCart: http://localhost:8082
    - Fulfillment: http://localhost:8083
 
+Notes:
+- Each service has a swagger.json that is accessible via ``<serviceUrl>/swagger/index.html``
+- A admin user is created by default with the following credentials:
+  - Email: ecommerce@admin.de
+  - Password: !abc123?
+- A customer user can be created via the Account service.
 
-Note: Each service has a swagger.json that is accessible via ``<serviceUrl>/swagger/index.html``
 
 # Explore
 
