@@ -29,29 +29,29 @@ Find further informations about swagger [here](https://swagger.io/)
 
 This is a short overview of all features the user can execute via the api:
 
-| Feature | Service | Endpoint | Frontend Url|
-|---------|---------|----------|-------------|
-| Customer registers new account | Account Service | POST /api/Authentication/register| TBD |
-| Customer loggs into Account | Account Service | POST/api/Authentication/login | TBD |
-| Customer views profile data | Account Service | GET /api/CustomerProfile |TBD |
-| Customer edits Profile data | Account Service | PUT /api/CustomerProfile | TBD |
-| Customer deletes Profile/Account | Account Service |  DELETE /api/CustomerProfile | TBD |
-| Customer searches for products | Inventory Service | GET /api/Products | TBD |
-| Customer views single product | Inventory Service | TBD | TBD |
-| Customer adds product to cart| Shopping Cart Service | PUT /api/ShoppingCart/items/{productId} | TBD |
-| Customer removes product from cart | Shopping Cart Service | DELETE /api/ShoppingCart/{productId} | TBD |
-| Customer view cart | Shopping Cart Service | GET /api/ShoppingCart | TBD |
-| Customer checks out cart | Shopping Cart Service | PATCH /api/ShoppingCart/state/ckeckout |
-| Customer pays order* | Fulfillment Service | PUT /api/Orders/{orderId}/state/pay |
-| Customer cancels order | Fulfillment Service | PUT /api/Orders/{orderId}/state/cancel |
-| Adminsitrator ships order | Fulfillment Service | PUT /api/OrderManagement/{orderId}/state/ship
-| Order is delivred by logistics service** | Fulfillment Service | PUT /api/OrderManagement/{orderId}/state/deliver
-| Adminsitrator  views revenue | Fulfillment| GET /api/revenue | TBD |
-| Adminsitrator edit product informations | Inventory Service | PATCH /api/ProductManagement/{id} | TBD |
-| Adminsitrator adds stock | Inventory Service | PUT /api/ProductManagement/{id}/stock/add | TBD |
-| Adminsitrator removes stock | Inventory Service | PUT /api/ProductManagement/{id}/stock/add | TBD |
-| Adminsitrator adds new product| Inventory Service | POST /api/ProductManagement | TBD |
-| Adminsitrator deletes product | Inventory Service | DELETE /api/ProductManagement/{id} | TBD |
+| Feature | Service | Endpoint                                         | Frontend Feature at Url     |
+|---------|---------|--------------------------------------------------|-----------------------------|
+| Customer registers new account | Account Service | POST /api/Authentication/register                | /auth/register              |
+| Customer loggs into Account | Account Service | POST/api/Authentication/login                    | /auth/login                 |
+| Customer views profile data | Account Service | GET /api/CustomerProfile                         | TBD                         |
+| Customer edits Profile data | Account Service | PUT /api/CustomerProfile                         | TBD                         |
+| Customer deletes Profile/Account | Account Service | DELETE /api/CustomerProfile                      | TBD                         |
+| Customer searches for products | Inventory Service | GET /api/Products                                | /shop                       |
+| Customer views single product | Inventory Service | TBD                                              | TBD                         |
+| Customer adds product to cart| Shopping Cart Service | PUT /api/ShoppingCart/items/{productId}          | /shop                       |
+| Customer removes product from cart | Shopping Cart Service | DELETE /api/ShoppingCart/{productId}             | /shopping-cart              |
+| Customer view cart | Shopping Cart Service | GET /api/ShoppingCart                            | /shopping-cart              |
+| Customer checks out cart | Shopping Cart Service | PATCH /api/ShoppingCart/state/ckeckout           | /shopping-cart?checkout=true |
+| Customer pays order* | Fulfillment Service | PUT /api/Orders/{orderId}/state/pay              | /order/{orderId}            |
+| Customer cancels order | Fulfillment Service | PUT /api/Orders/{orderId}/state/cancel           | TBD                         | 
+| Adminsitrator ships order | Fulfillment Service | PUT /api/OrderManagement/{orderId}/state/ship    | /admin/orders               |
+| Order is delivred by logistics service** | Fulfillment Service | PUT /api/OrderManagement/{orderId}/state/deliver | TBD                         |
+| Adminsitrator  views revenue | Fulfillment| GET /api/revenue                                 | /admin/revenue              |
+| Adminsitrator edit product informations | Inventory Service | PATCH /api/ProductManagement/{id}                | /admin/products/{productId} |
+| Adminsitrator adds stock | Inventory Service | PUT /api/ProductManagement/{id}/stock/add        | /admin/products/{productId} |
+| Adminsitrator removes stock | Inventory Service | PUT /api/ProductManagement/{id}/stock/remove     | /admin/products/{productId} |
+| Adminsitrator adds new product| Inventory Service | POST /api/ProductManagement                      | /products/add |
+| Adminsitrator deletes product | Inventory Service | DELETE /api/ProductManagement/{id}               | /admin/products/{productId} |
 
 \* Payment is for simplicity reasons a blackbox feature. This feature should usually not be an API endpoint, it should be handled by a payment provider. The application should then automatically validate the payment process at the payment provider.
 
