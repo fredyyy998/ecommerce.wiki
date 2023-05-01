@@ -1,5 +1,19 @@
 This page covers a brief overview and description of the code. Here, we'll explore the directory structure and the fundamental ideas on which the code depends.
 
+## Content
+
+1. [Directory Structure](#directory-structure)
+   1. [Common Project](#common-project)
+   2. [Services](#services)
+      1. [.Core](#core)
+      2. [.Application](#application)
+      3. [.Infrastructure](#infrastructure)
+      4. [.Web](#web)
+      5. [.Test and .IntegrationTest](#test-and-integrationtest)
+2. [Interesting interactions](#interesting-interactions)
+   1. [Event Dispatching with MediatR](#event-dispatching-with-mediatr)
+   2. [Service Configuration](#service-configuration)
+
 # Directory Structure
 
 The core of the code is located in the `src` directory. The `src` directory contains the following subdirectories:
@@ -50,9 +64,9 @@ The .Web project contains the exposed API logic. It will handle exceptions and d
 
 The .Test and .IntegrationTest projects contain the xUnit tests for the service.
 
-## Interesting interactions
+# Interesting interactions
 
-### Event Dispatching with MediatR
+## Event Dispatching with MediatR
 
 DomainEvents are raised in the root entity of the aggregate. They are kept there until the aggregate is saved to the database.
 The method `SaveChangesAsync` in the `DbContext` class of each service is overriden to dispatch the events to the MediatR. Then
@@ -74,11 +88,7 @@ The `CustomerRegisteredEventHandler` published the event to kafka in the `Handle
 ![image](https://user-images.githubusercontent.com/52490308/235169221-37d83162-fe2c-450b-9c79-afd55c810597.png)
 
 
-
-
-
-
-### Service Configuration
+## Service Configuration
 
 Usually the service configuration is done in the `Program.cs` class of the .Web project. Since this can be a mess with multiple services, repository EventHandler, EventConsumer etc., this
 is done it the Configuration directory found the the .Web project of each service. The installation of the services is done in the `DependencyInjection` class from the Common.Web NuGet package.

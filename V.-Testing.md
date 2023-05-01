@@ -1,8 +1,10 @@
+Read all about testing. Learn how to run tests and what kind of tests are available.
+
 ## Content
 
-1. Unit test per microservice
-2. Integration tests
-3. End-to-end tests or integration tests across the microservices
+1. [Unit test per microservice](#unit-test-per-microservice)
+2. [Integration tests](#integration-tests)
+3. [End-to-end tests or integration tests across the microservices](#end-to-end-tests-or-integration-tests-across-the-microservices)
 
 # Unit test per microservice
 

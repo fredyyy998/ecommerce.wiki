@@ -1,3 +1,4 @@
+This page will give a brief overview of the deployment of the application. It will cover the deployment of the application to with Github Actions.
 
 ## Content
 

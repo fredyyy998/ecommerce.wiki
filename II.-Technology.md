@@ -1,4 +1,3 @@
-# Used Technology
 
 Find a short introduction which software was used, how and why.
 
@@ -8,13 +7,13 @@ Find a short introduction which software was used, how and why.
 
 ---
 
-## Docker
+# Docker
 
 Docker is a platform for creating, and running applications in containers. Containers are lightweight, portable, and isolated environments that can run on any system that supports Docker. Further information can be found [here](https://www.docker.com/).
 
 In this project docker is used mainly to provide the infrastructure. But it can also be used to start the complete application i a containerized environment.
 
-### Docker in Development
+## Docker in Development
 
 For development it is recommended to start latest the infrastructure container (zookeeper, kafka and db). The infrastructure container can be started with `docker-compose -f docker.-compose.infrastucture.yml up`. Furhter the services which are not actively being worked on can be started. Therefore run `docker.compose up <container service names to start>` and append all services that should be started. The services which are worked can then be started via the CLI or the IDE.
 
@@ -29,7 +28,7 @@ The docker container architecture looks like this:\n
 <image src="https://user-images.githubusercontent.com/52490308/235147901-456b4047-5357-45ee-b6dd-c35e1e564807.png" width="970"/>
 
 
-## Postgres
+# Postgres
 
 PostgreSQL is an open source object-relational database. It offers data storage and scalability, with support for various programming languages and platforms.
 
@@ -48,11 +47,11 @@ After running the migrations of each service like explained in the getting start
 - OrderDev
 - ShoppingCartDev
 
-## Apache Kafka
+# Apache Kafka
 
 Apache Kafka is an open-source distributed streaming platform that is made to handle real-time data. It enables fault-tolerant and scalable publishing, subscribing and soring of streams. Kafka uses key-value messages that can originate from different producers. The data can be pusblished into different topics. So called consumers can then read the different topcis.
 
-### Zookeeper
+## Zookeeper
 
 To be able to run Kafka there is also the zookeeper service. Zookeeper is also developed by Apache. It serves as centralized service to manage Kafka. This is necessary since there can be multiple Kafka nodes. Then the zookeeper handles synchronization, naming, tracling each Kafka node etc.
 
