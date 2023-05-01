@@ -8,7 +8,7 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
 
 1. [Install Docker](https://docs.docker.com/get-docker/)
 2. [Install DotNet CLI](https://learn.microsoft.com/de-de/dotnet/core/tools/)
-3. Reference the Common Nuget Package of the Project in the NuGet.Config. How to add a new source to the NuGet.Config (https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-add-source). Either do:
+3. Reference the Common Nuget Package of the Project in the NuGet.Config. [How to add a new source to the NuGet.Config](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-add-source). Either do:
 
    1. Add the github nuget repository https://nuget.pkg.github.com/fredyyy998/index.json in your NuGet.Config
 
@@ -16,6 +16,8 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
 
    1. Build the package by yourself and pack the project with `dotnet pack -o {direcotry path}`
    2. Reference the local package directory in your NuGet.Config
+
+A more detailed description can be found at the Deployment section of the wiki [here](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment#nuget-packages).
 
 4. Setup the database (this hopefully wont be necessary soon)
    1. [Install DotNet EF Core Tools](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install)
