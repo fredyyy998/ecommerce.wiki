@@ -49,4 +49,6 @@ Notes:
 - [[Code|IV.-Code]]
 - [[Testing|V.-Testing]]
 - [[Deployment|VI.-Deployment]]
+- [[Future Ideas|VII.-Future-Ideas]]
+- [[Known Issues|VIII.-Known-Issues]]
 
