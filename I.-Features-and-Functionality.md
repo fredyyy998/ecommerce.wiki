@@ -6,11 +6,6 @@ This page covers the features and functionality of the ecommerce application and
 - [Feature List](#Feature-List)
 - [All applications and services](#All-applications-and-services)
 
-# Web Ui
-The Web ui is build in a separate project that can be found [here](https://github.com/fredyyy998/ecommerce-frontend). That project is not necessary.
-
-// TBD add some text how to use and where to find the main feature.
-
 # Swagger UI
 
 Each service automatically creates a Swagger UI. You should find the Swagger UI page for each service at `<serviceUrl>/swagger/index.html`. The Swagger UI allows you test the services Web API Endpoints.
@@ -72,7 +67,15 @@ There are also some important features running in the background:
 | Remove product stock when products shopping cart is ckecked out | Inventory Service |
 | Readd product stock when order is canceled | Inventory Service |
 
+
+# Web Ui
+The Web ui is build in a separate project that can be found [here](https://github.com/fredyyy998/ecommerce-frontend). That project is not necessary.
+
+// TBD add some text how to use and where to find the main feature.
+
 # All applications and services
+
+- Web UI: http://localhost:4200
 
 - Microservices
    - Inventory service: http://localhost:8080
@@ -83,3 +86,4 @@ There are also some important features running in the background:
 - Infrastructure
    - Postgres Database: localhost:5432
    - Kafka: localhost:19092
+
