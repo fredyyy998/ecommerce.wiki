@@ -1,5 +1,87 @@
+
+## Content
+
+1. [NuGet Packages](#nuget-packages)
+2. [Docker Images](#docker-images)
+
+# NuGet Packages
+
 [![NuGet Package](https://github.com/fredyyy998/ecommerce/actions/workflows/publish-packages.yml/badge.svg)](https://github.com/fredyyy998/ecommerce/actions/workflows/publish-packages.yml)
 
-[![UnitTest](https://github.com/fredyyy998/ecommerce/actions/workflows/unit-test.yml/badge.svg)](https://github.com/fredyyy998/ecommerce/actions/workflows/unit-test.yml)
+As part of the CI/CD pipeline, the projects shared libraries are published as NuGet packages. The packages are published to the GitHub Package Registry.
 
+## How to use the packages
+
+To use the packages, there are two ways. Use the packages that are published to the GitHub Package Registry or use build and pack the images locally.
+
+### Use the packages from GitHub Package Registry
+
+To use the packages from the GitHub Package Registry, you need to add the GitHub Package Registry as a package source. To do this, you need to add the following configuration to your NuGet configuration file. The configuration file is located at `%appdata%\NuGet\NuGet.Config` on Windows and `~/.nuget/NuGet/NuGet.Config` on Linux.
+
+Run ``dotnet nuget add source https://nuget.pkg.github.com/fredyyy998/index.json -n github -u <username> -p <access_key>`` to add the source to the NuGet.Config or
+
+Add the following code:
+```xml
+<configuration>
+    ... other configuration
+    <packageSources>
+        ... other sources
+        <add key="github" value="https://nuget.pkg.github.com/fredyyy998/index.json" />
+    </packageSources>
+
+    <packageSourceCredentials>
+        <github>
+            <add key="Username" value="<username>" />
+            <add key="ClearTextPassword" value="<access_key>" />
+        </github>
+    </packageSourceCredentials>
+</configuration>
+
+````
+
+After this setup the packages should be available in the project. Otherwise reload the NuGet packages in the NuGet package manager.
+
+### Use the packages locally
+
+To use the packages locally, you need to build and pack the packages locally. To do this follow the steps below:
+
+1. Go into the Common solution ``src/Ecommerce.Common``
+2. Build the package by yourself and pack the project with `dotnet pack -o <direcotry path>`
+3. Reference the local package directory in your NuGet.Config, run ``dotnet nuget add source <direcotry path>`` to add the source to the NuGet.Config or \
+Add the following code:
+
+```xml
+<configuration>
+    ... other configuration
+    <packageSources>
+        ... other sources
+        <add key="Offline Packages" value="<direcotry path>" />
+    </packageSources>
+    
+</configuration>
+
+````
+
+After any of this setup the packages should be available in the project. Otherwise reload the NuGet packages in the NuGet package manager.
+
+
+## Updating the packages
+
+To update the packages, you need to update the version in the `Ecommerce.Common.csproj` file. To publish the packages trigger the CI/CD pipeline **NuGet Package**. The pipeline will build and publish the packages to the GitHub Package Registry and the new versions of the packages will be available.
+
+# Docker Images
 [![Docker images](https://github.com/fredyyy998/ecommerce/actions/workflows/publish-docker-images.yml/badge.svg)](https://github.com/fredyyy998/ecommerce/actions/workflows/publish-docker-images.yml)
+
+The projects services are build as Docker images and published to the GitHub Container Registry. The images are build with the GitHub Actions, these must be triggered manually.
+
+## How to use the images
+
+A single image can be used by pulling the image from the GitHub Container Registry. To do this simply run ``rocker pull ghcr.io/fredyyy998/<service name>:<tag>``. For tag is is recommended to use latest, since there is no versioning yet.
+
+However it is simpler to start the whole application with the docker-compose file. To do this run ``docker-compose up``. This will start the whole application with the latest images.
+
+## Updating the images
+
+To update the images, you can simply trigger the CI/CD pipeline **Docker Images**. The pipeline will build and publish the images to the GitHub Container Registry and the new versions of the images will be available. 
+To use the newly published images, you need to pull the images again. You could also delete the old images for each service, and when the container start again they will pull automatically. But there must be some
+manual work to do.
