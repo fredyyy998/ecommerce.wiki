@@ -10,7 +10,7 @@ The project was build with dotnet version 6.0.16, its recommended to use that ve
 
 1. [Install Docker](https://docs.docker.com/get-docker/)
 2. [Install DotNet](https://learn.microsoft.com/de-de/dotnet/core/install/)
-3. Get the common NuGet packages of the project. There are two ways to archive this. Do either of the following approaches. The first one is more time consuming but you will always be able to pull the package automatically from the github package repository. If you are not 
+3. Get the common NuGet packages of the project. There are two ways to archive this. Do either of the following approaches. The first one is more time consuming but you will always be able to pull the package automatically from the github package repository.
 
    - [Add the github nuget repository in your NuGet.Config](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment#use-the-packages-from-github-package-registry)
 
