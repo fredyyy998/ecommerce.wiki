@@ -19,7 +19,7 @@ The project was build with dotnet version 6.0.16, its recommended to use that ve
    - [Build the package locally](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment#use-the-packages-locally)
 
 4. Setup the database (this hopefully wont be necessary soon)
-   1. [Install DotNet EF Core Tools](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install)
+   1. [Install DotNet EF Core Tools](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install#get-the-net-core-cli-tools)
    2. Run `docker-compose up -f docker-compose.infrastructure.yml up` to start the infrastructure separately.
    3. Go into each service Web project (e.g `cd src/Services/Account/Account.Web`)
    4. Run `dotnet ef database update`
