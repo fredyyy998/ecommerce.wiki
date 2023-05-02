@@ -11,6 +11,7 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
 3. Reference the Common Nuget Package of the Project in the NuGet.Config. [How to add a new source to the NuGet.Config](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-add-source). Either do:
 
    1. Add the github nuget repository https://nuget.pkg.github.com/fredyyy998/index.json in your NuGet.Config
+   2. Authenticate at the github repository [furhter informations](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-nuget-registry#authenticating-with-a-personal-access-token)
 
    or
 
