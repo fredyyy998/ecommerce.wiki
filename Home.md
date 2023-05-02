@@ -10,17 +10,13 @@ The project was build with dotnet version 6.0.16, its recommended to use that ve
 
 1. [Install Docker](https://docs.docker.com/get-docker/)
 2. [Install DotNet CLI](https://learn.microsoft.com/de-de/dotnet/core/tools/)
-3. Reference the Common Nuget Package of the Project in the NuGet.Config. [How to add a new source to the NuGet.Config](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-add-source). Either do:
+3. Get the common NuGet packages of the project. Their are two ways to archive this. Do either of the following approach. The first one is more time consuming but you will always be able to pull the package automatically from the github package repository. If you are not 
 
-   1. Add the github nuget repository https://nuget.pkg.github.com/fredyyy998/index.json in your NuGet.Config
-   2. Authenticate at the github repository [furhter informations](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-nuget-registry#authenticating-with-a-personal-access-token)
+   - [Add the github nuget repository in your NuGet.Config](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment#use-the-packages-from-github-package-registry)
 
    or
 
-   1. Build the package by yourself and pack the project with `dotnet pack -o {direcotry path}`
-   2. Reference the local package directory in your NuGet.Config
-
-A more detailed description can be found at the Deployment section of the wiki [here](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment#nuget-packages).
+   - [Build the package locally](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment#use-the-packages-locally)
 
 4. Setup the database (this hopefully wont be necessary soon)
    1. [Install DotNet EF Core Tools](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install)
