@@ -39,6 +39,7 @@ Add the following code:
 </configuration>
 
 ````
+As `username` insert your github username. For the `access_key` generate a personal access token with `read:packages` rights. Access tokens can be generated at Settings > Developer Settings > Personal Access Tokens > Tokens classic. [Read more about permissions for packages](https://docs.github.com/en/packages/learn-github-packages/about-permissions-for-github-packages#about-scopes-and-permissions-for-package-registries)
 
 After this setup the packages should be available in the project. Otherwise reload the NuGet packages in the NuGet package manager.
 
