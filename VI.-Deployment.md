@@ -76,6 +76,15 @@ To update the packages, you need to update the version in the `Ecommerce.Common.
 
 The projects services are build as Docker images and published to the GitHub Container Registry. The images are build with the GitHub Actions, these must be triggered manually.
 
+## Use localy build images
+
+There is also the possiblity to not use the docker images from the github repository. To use localy build images follow these steps:
+
+1. [Have the Nuget Packages ready to use](#Use-the-packages-locally)
+2. Have the database migrated like explained in the [Getting Started](https://github.com/fredyyy998/ecommerce/wiki#getting-started) section step 4
+3. Build every service with the command `dotnet publish <service_name>.Web -c Release` within the root of the service
+4. After every service is build use `docker-compose -f docker-compose.local.yml up`
+
 ## How to use the images
 
 A single image can be used by pulling the image from the GitHub Container Registry. To do this simply run ``rocker pull ghcr.io/fredyyy998/<service name>:<tag>``. For tag is is recommended to use latest, since there is no versioning yet.
