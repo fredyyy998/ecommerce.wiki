@@ -10,8 +10,7 @@ Read all about testing. Learn how to run tests and what kind of tests are availa
 
 Within each service folder/solution is a test project usually called `<service-name>.Test`. This project contains unit tests for the service. The tests are written using xUnit and Moq.
 
-![image](https://user-images.githubusercontent.com/52490308/235427629-28a4b775-e939-4738-a255-560acc74bf2f.png)
-
+<image src="https://user-images.githubusercontent.com/52490308/235427629-28a4b775-e939-4738-a255-560acc74bf2f.png" width="300" \>
 
 ## Running the tests
 
