@@ -6,6 +6,8 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
 
 # Getting Started
 
+The project was build with dotnet version 6.0.16, its recommended to use that verssion.
+
 1. [Install Docker](https://docs.docker.com/get-docker/)
 2. [Install DotNet CLI](https://learn.microsoft.com/de-de/dotnet/core/tools/)
 3. Reference the Common Nuget Package of the Project in the NuGet.Config. [How to add a new source to the NuGet.Config](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-add-source). Either do:
