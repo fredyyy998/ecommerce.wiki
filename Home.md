@@ -6,17 +6,13 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
 
 # Getting Started
 
-The project was build with dotnet version 6.0.16, its recommended to use that verssion.
+The project was build with dotnet version 6.0.16, its recommended to use that verssion. The following instructions will take advantage of the github package repositories, where NuGet packages and Docker images are deployed. If you are more comfortable with using your own images take a look on the [Deployment](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment) page. There you can find two section on how to build NuGet and Docker locally. 
 
 1. [Install Docker](https://docs.docker.com/get-docker/)
 2. [Install DotNet](https://learn.microsoft.com/de-de/dotnet/core/install/)
-3. Get the common NuGet packages of the project. There are two ways to archive this. Do either of the following approaches. The first one is more time consuming but you will always be able to pull the package automatically from the github package repository.
-
+3. Get the common NuGet packages of the project. 
    - [Add the github nuget repository in your NuGet.Config](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment#use-the-packages-from-github-package-registry)
-
-   or
-
-   - [Build the package locally](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment#use-the-packages-locally)
+   - Refresh NuGet packages, if its not done automatically
 
 4. Setup the database (this hopefully wont be necessary soon)
    1. [Install DotNet EF Core Tools](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install#get-the-net-core-cli-tools)
