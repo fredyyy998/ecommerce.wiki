@@ -24,7 +24,7 @@ The core of the code is located in the `src` directory. The `src` directory cont
 The first subdirectory in `src` is the Ecommerce.Common project. It contains a .NET solution with currently three projects.
 The projects offer code that is mostly shared between multiple other projects in the application.
 Each projects in the Common solution is a .NET Library that can be packed to a NuGet package.
-These Nuget packages are then used in the other projects. The following list gives a brief overview of the projects in the Common solution:
+These NuGet packages are then used in the other projects. The following list gives a brief overview of the projects in the Common solution:
 
 - Ecommerce.Common.Core: Contains code for the DDD implementation for the core domain logic of each service.
 - Ecommerce.Common.Kafka: Contains a wrapper for the Confluent.Kafka library that is used to communicate with Kafka.
@@ -33,7 +33,7 @@ These Nuget packages are then used in the other projects. The following list giv
 These projects can be built and packed to NuGet packages by running the following command `dotnet pack -o {direcotry path}` in
 the root of each project. Another way to build and pack teh solution are the GitHub Actions that are configured in the
 `.github/workflows/publish-packages.yml` file. These actions can be triggered manually in the actions tab of the GitHub repository.
-To use the packages reference the github package registry in the `NuGet.config` file of the project, like explained in the getting started section.
+To use the packages reference the github package registry in the `NuGet.config` file of the project, like explained on the [Deployment page](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment).
 
 ## Services
 
@@ -54,7 +54,8 @@ The .Application project contains the application logic of the service. This lay
 
 ### .Infrastructure
 
-The .Infrastructure project contains the implementation of the database and the inter service communication. It contains the implementation of the repositories and the Kafka consumer and producer.
+The .Infrastructure project contains the implementation of the database and the inter service communication.
+It contains the implementation of the repositories and the Kafka consumer and producer.
 
 ### .Web
 
@@ -62,7 +63,7 @@ The .Web project contains the exposed API logic. It will handle exceptions and d
 
 ### .Test and .IntegrationTest
 
-The .Test and .IntegrationTest projects contain the xUnit tests for the service.
+The .Test and .IntegrationTest projects contain the Unit and Integrations Tests written in xUnit, for each service.
 
 # Interesting interactions
 
@@ -79,7 +80,8 @@ CustomerRegistedEvent added at customer registration:
 ![image](https://user-images.githubusercontent.com/52490308/235167434-22a0c0e4-2e30-4be1-9ffc-33759914c505.png)
 
 
-1. Entity (Customer is saved to databse)
+`SaveChangesAsync` override:
+1. Entity (Customer) is saved to database
 2. All domain events are extracted from all saved root entities in the transaction
 3. All raised domain events are published to the mediater
 ![image](https://user-images.githubusercontent.com/52490308/235168548-2361e0a3-939e-4074-a76b-12767ecee383.png)
@@ -90,7 +92,7 @@ The `CustomerRegisteredEventHandler` published the event to kafka in the `Handle
 
 ## Service Configuration
 
-Usually the service configuration is done in the `Program.cs` class of the .Web project. Since this can be a mess with multiple services, repository EventHandler, EventConsumer etc., this
+Usually the service configuration is done in the `Program.cs` class of the .Web project. Since this can be a mess with multiple Services, Repositories, EventHandler, EventConsumer etc., this
 is done it the Configuration directory found the the .Web project of each service. The installation of the services is done in the `DependencyInjection` class from the Common.Web NuGet package.
 This class will look for all classes that implement the `IServiceInstaller` interface and call the `InstallServices` method. This way the configuration of the services can be split up
 into different topics and therefore different ServiceInstaller classes. Then the `Program.cs` will only need to call ` builder.Services.InstallServices(configuration, Assembly.GetExecutingAssembly())`
