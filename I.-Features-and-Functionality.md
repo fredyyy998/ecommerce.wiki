@@ -1,18 +1,19 @@
 This page covers the features and functionality of the ecommerce application and assumes the project is already ready to run.
 
 ## Content
-- [Web UI](#Web-UI)
 - [Swagger UI](#Swagger-UI)
 - [Feature List](#Feature-List)
+- [Web UI](#Web-UI)
 - [All applications and services](#All-applications-and-services)
 
 # Swagger UI
 
-Each service automatically creates a Swagger UI. You should find the Swagger UI page for each service at `<serviceUrl>/swagger/index.html`. The Swagger UI allows you test the services Web API Endpoints.
+Each service automatically creates a Swagger UI. You should find the Swagger UI page for each service at `<serviceUrl>/swagger/index.html`. 
+The Swagger UI allows you to test the services Web API Endpoints.
 
 ![image](https://user-images.githubusercontent.com/52490308/233374227-750f696b-44f2-4f4e-abb4-e07372b4e435.png)
 
-To test the Endpoints:
+To test the Endpoints for example:
 1. Click on `/api/authentication/register`
 2. Click `Try it out`
 3. _Optionally_ change the POST body data
@@ -22,6 +23,8 @@ Then swagger makes a request to the endpoint and you should see a similar result
 
 ![image](https://user-images.githubusercontent.com/52490308/233375964-f167e153-3f73-4405-bfa8-52fef8a50f52.png)
 
+Most Endpoints will need a authorization. For that obtain the jwt from the login endpoint. Then click on the `Authorize` button and enter the jwt with the format `Bearer <token>`
+in the dialog.
 
 Find further informations about swagger [here](https://swagger.io/)
 
@@ -55,7 +58,9 @@ This is a short overview of all features the user can execute via the api:
 
 \* Payment is for simplicity reasons a blackbox feature. This feature should usually not be an API endpoint, it should be handled by a payment provider. The application should then automatically validate the payment process at the payment provider.
 
-\** Delivery is as well a blackbox feature, with the same reasons as above.  After the order has been dispatched, a logistics service provider will usually issue the order. This would require the use of their services to track the status. For that potentially another small service could observe the commissioned logistic service provider could be observed and the parcel state could be directed into the system.
+\** Delivery is as well a blackbox feature, with the same reasons as above.  After the order has been dispatched, a logistics service provider will usually issue the order.
+This would require the use of their services to track the status. For that potentially another small service could observe the commissioned logistic service provider, 
+ and the parcel state could be directed into the system.
 
 There are also some important features running in the background:
 
@@ -65,19 +70,19 @@ There are also some important features running in the background:
 | Remove products reservation when product is removed from shopping cart | Shopping Cart Service |
 | Timeout shopping cart and remove reservation | Shopping Cart Service |
 | Remove product stock when products shopping cart is ckecked out | Inventory Service |
-| Readd product stock when order is canceled | Inventory Service |
+| Read product stock when order is canceled | Inventory Service |
 
 
 # Web Ui
 The Web ui is build in a separate project that can be found [here](https://github.com/fredyyy998/ecommerce-frontend). That project is not necessary.
 
 The frontend project is build with angular and is a single page application. It offers a simple user interface to interact with the backend services. The frontend is not necessary to use the backend services. The backend services can be used with any other client that can send http requests.
-It is definitely not a production ready frontend. It is just a simple frontend to test and simpler use of the backend services.
+It is definitely not a production ready frontend. It is just a simple frontend to test and simplify the use of the backend services.
 
-The frontend startup is already setup in der `docker-compose.webui.yml` file. Simply start it with `docker-compose -f docker-compose.webui.yml up`.
+The frontend startup is already setup in the `docker-compose.webui.yml` file. Simply start it with `docker-compose -f docker-compose.webui.yml up`.
 It will start all services and the frontend. The frontend is then available at `http://localhost:4200`.
 
-The pages for a normal customer should be accessible completely through ui interaction. There is also a admin area, that is only accessible when logged in as a administrator at the url `/admin`.
+The pages for a normal customer should be accessible completely through ui interaction. There is also an admin area, that is only accessible when logged in as an administrator at the url `/admin`.
 
 For further information check out the frontend repository https://github.com/fredyyy998/ecommerce-frontend.
 
