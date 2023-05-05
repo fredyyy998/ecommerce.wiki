@@ -10,11 +10,11 @@ Read all about testing. Learn how to run tests and what kind of tests are availa
 
 Within each service folder/solution is a test project usually called `<service-name>.Test`. This project contains unit tests for the service. The tests are written using xUnit and Moq.
 
-<image src="https://user-images.githubusercontent.com/52490308/235427629-28a4b775-e939-4738-a255-560acc74bf2f.png" width="300" \>
+<image src="https://user-images.githubusercontent.com/52490308/235427629-28a4b775-e939-4738-a255-560acc74bf2f.png" width="300" />
 
 ## Running the tests
 
-The tests can be run from the used IDE or from the command line. To run the tests from the command line, navigate to the test project folder and run `dotnet test`.
+The tests can be executed from the IDE used or from the command line. To run the tests from the command line, navigate to the test project folder and run `dotnet test`.
 To run the tests from the IDE access the TestExplorer of your IDE and run the tests ([Visual Studio instructions](https://learn.microsoft.com/en-us/visualstudio/test/run-unit-tests-with-test-explorer?view=vs-2022), or [Rider instructions](https://www.jetbrains.com/help/rider/Reference_Windows_Unit_Tests.html#explorer-tab))
 
 
@@ -22,10 +22,9 @@ To run the tests from the IDE access the TestExplorer of your IDE and run the te
 
 # Integration tests
 
-Integration tests are located in the `IntegrationTests` folder. The tests are written using xUnit and Moq. The tests are using a test server and a test database. The test server is configured to use the test database. The test database is created and seeded with test data before the tests are running. After the tests are run the test database is deleted.
+Integration tests are located in the `IntegrationTests` folder. The tests are written using xUnit and Moq. The tests are using a test server and a test database. The test server is configured to use the test database. The test database is created and seeded with test data before the tests are running. After the tests have run the test database is deleted.
 
-Currently the integration tests are a bit messy to run. Setting them up does only work partly automatically. The database migrations need to run manually before the tests can be run.
-Also only the Account service has a good test coverage. Therefore the  integration tests need some more work to be useful.
+Currently the integration tests are a bit messy to run. Setting them up does only work partly automatically. The database migrations have to executed manually before the tests can be executed. Therefore the  integration tests need some more work to be useful.
 
 # End-to-end tests or integration tests across the microservices
 
