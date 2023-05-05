@@ -6,23 +6,24 @@ The main sections of the wiki can always be accessed from the sidebar on the rig
 
 # Getting Started
 
-The project was build with dotnet version 6.0.16, its recommended to use that verssion. The following instructions will take advantage of the github package repositories, where NuGet packages and Docker images are deployed. If you are more comfortable with using your own images take a look on the [Deployment](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment) page. There you can find two section on how to build NuGet and Docker locally. 
+The project was build with .net version 6.0.16. The following instructions will take advantage of the github package repositories, where NuGet packages and Docker images are deployed. 
+If you are more comfortable with using your own images take a look on the [Deployment](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment) page. There you can find two sections on how to build NuGet and Docker locally. 
 
 1. [Install Docker](https://docs.docker.com/get-docker/)
 2. [Install DotNet](https://learn.microsoft.com/de-de/dotnet/core/install/)
-3. Get the common NuGet packages of the project. 
+3. Get the common NuGet packages of the project
    - [Add the github nuget repository in your NuGet.Config](https://github.com/fredyyy998/ecommerce/wiki/VI.-Deployment#use-the-packages-from-github-package-registry)
    - Refresh NuGet packages, if its not done automatically
 
 4. Setup the database (this hopefully wont be necessary soon)
    1. [Install DotNet EF Core Tools](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install#get-the-net-core-cli-tools)
-   2. Run `docker-compose up -f docker-compose.infrastructure.yml up` to start the infrastructure separately.
+   2. Run `docker-compose -f docker-compose.infrastructure.yml up` to start the infrastructure separately
    3. Go into each service Web project (e.g `cd src/Services/Account/Account.Web`)
    4. Run `dotnet ef database update`
    5. Repeat step 3 and 4 for each service
    6. Run `docker-compose down`
 
-4. Run `docker-compose up` in the project root to start the docker container providing a postgres database, the infrastructure for Apache Kafka and each web service in a seperate container.
+4. Run `docker-compose up` in the project root to start the docker container providing a postgres database, the infrastructure for Apache Kafka and each web service in a separate container
 
 5. When each container is running the services should be accessible:
    - Inventory: http://localhost:8080
