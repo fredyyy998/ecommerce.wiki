@@ -1,6 +1,6 @@
 # Welcome to the ecommerce wiki!
 
-E-Commerce Project based on microservice architecture build with [Microsfot .net](https://dotnet.microsoft.com/en-us/). In this wiki, we will explore some further aspects of the project, like infrastructure, architecture and general scope of functionality.
+This E-Commerce Project is based on microservice architecture build with [Microsfot .net](https://dotnet.microsoft.com/en-us/). In this wiki, we will explore some further aspects of the project, like infrastructure, architecture and general scope of functionality.
 
 The main sections of the wiki can always be accessed from the sidebar on the right side.
 
