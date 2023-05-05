@@ -1,4 +1,4 @@
-This page will cover a overview of the architecture of the project. The architecture is based on the microservice architecture pattern.
+This page will cover an overview of the architecture of the project. The architecture is based on the microservice architecture pattern.
 
 
 1. [Overview](#Overview)
@@ -57,5 +57,4 @@ For example on the following image, we can see the layers and the core component
 
 On the above image each box or layer has its own project. All projects of a service are grouped in a Solution. With this approach
 we can identify the responsibilities of each layer and also its made sure that the dependency inversion principle must be followed.
-In .net we can only reference projects uni-directionally, so we can't have a domain class use a application class or infrastructure class by mistake.\n
-Each service in this project follows this pattern. 
+In .net we can only reference projects uni-directionally, so we can't have a domain class use a application class or infrastructure class by mistake.
