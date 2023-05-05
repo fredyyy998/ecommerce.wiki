@@ -9,7 +9,7 @@ These further information's a could be:
 - Product Category
 - Product Tags
 - Product Brand
-- Product Variants (e.g. different sizes, colors, etc.) bound to single the product
+- Product Variants (e.g. different sizes, colors, etc.) bound to a single product
 
 ## Image Service
 
