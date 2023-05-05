@@ -11,11 +11,16 @@ Find a short introduction which software was used, how and why.
 
 Docker is a platform for creating, and running applications in containers. Containers are lightweight, portable, and isolated environments that can run on any system that supports Docker. Further information can be found [here](https://www.docker.com/).
 
-In this project docker is used mainly to provide the infrastructure. But it can also be used to start the complete application i a containerized environment.
+In this project docker is used mainly to provide the infrastructure. But it can also be used to start the complete application in a containerized environment.
 
 ## Docker in Development
 
-For development it is recommended to start latest the infrastructure container (zookeeper, kafka and db). The infrastructure container can be started with `docker-compose -f docker.-compose.infrastucture.yml up`. Furhter the services which are not actively being worked on can be started. Therefore run `docker.compose up <container service names to start>` and append all services that should be started. The services which are worked can then be started via the CLI or the IDE.
+For development it is recommended to start at least the infrastructure container (zookeeper, kafka and db). The infrastructure container can be started with
+`docker-compose -f docker-compose.infrastucture.yml up`.
+
+If one ore several services are actively developed, its recommended to us the normal `docker-compose.yml` and start the necessary containers with `docker-compose up <container service names to start>`. 
+The services which are worked can then be started via the CLI or the IDE.
+
 
 Example:\
 Start everything except the Account service
@@ -24,7 +29,7 @@ Start everything except the Account service
 Note:\
 There is no way to exclude one specific file from the compose startup.
 
-The docker container architecture looks like this:\n
+The docker container architecture looks like this:\
 <image src="https://user-images.githubusercontent.com/52490308/235147901-456b4047-5357-45ee-b6dd-c35e1e564807.png" width="970"/>
 
 
@@ -41,7 +46,7 @@ The postgres instance that is started with `docker-compose up` or `docker-compos
 User: postgres\
 Password postgres
 
-After running the migrations of each service like explained in the getting started section the following database should be created:
+After running the migrations of each service like explained in the [getting started section](https://github.com/fredyyy998/ecommerce/wiki#getting-started) the following databases should be created:
 - AccountDev
 - InventoryDev
 - OrderDev
@@ -49,15 +54,16 @@ After running the migrations of each service like explained in the getting start
 
 # Apache Kafka
 
-Apache Kafka is an open-source distributed streaming platform that is made to handle real-time data. It enables fault-tolerant and scalable publishing, subscribing and soring of streams. Kafka uses key-value messages that can originate from different producers. The data can be pusblished into different topics. So called consumers can then read the different topcis.
+Apache Kafka is an open-source distributed streaming platform that is made to handle real-time data. It enables fault-tolerant and scalable publishing, subscribing and storing of streams. Kafka uses key-value messages that can originate from different producers. The data can be pusblished into different topics. So called consumers can then read the different topcis.
 
 ## Zookeeper
 
-To be able to run Kafka there is also the zookeeper service. Zookeeper is also developed by Apache. It serves as centralized service to manage Kafka. This is necessary since there can be multiple Kafka nodes. Then the zookeeper handles synchronization, naming, tracling each Kafka node etc.
+To be able to run Kafka there is also the zookeeper service. Zookeeper is also developed by Apache. It serves as centralized service to manage Kafka. 
+This is necessary since there can be multiple Kafka nodes. Then the zookeeper handles synchronization, naming, tracking each Kafka node etc.
 
 ---
 
-Kafka is used in this project to facilitate communication between the services. Any service can produce messages on its topic. Any other service can then listen to the relevant messages. On startup of the kafka container it will create the following topics:
+Kafka is used in this project to facilitate communication between the services. Each service has an assigned topic, to publish on. Any other service can then listen to the relevant messages. On startup of the kafka container it will create the following topics:
 - account
 - inventory
 - shopping-cart
