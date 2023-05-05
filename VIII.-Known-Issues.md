@@ -10,8 +10,8 @@ Currently there are no breaking issues known.
 
 ## Minor Issues
 
-- Product administration endpoints of the ``inventpry-service``
-  - They offer the necessary tools the administrate a product but they are not very user friendly to use
+- Product administration endpoints of the ``inventory-service``
+  - They offer the necessary tools to administrate a product but they are not very user friendly to use
   - Having an endpoint to add a specific number of product stock is nice, but there also should be the possibility to simply change the stock of a product  
 
 - Products can in theory have different currencies, but the shopping cart does not differ them, tho there could be a shopping cart with different currencies
