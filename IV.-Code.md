@@ -106,6 +106,8 @@ Configuration of Account service:
 `DependencyInjection` class, that collects all `IServiceInstallers` and executes the `InstallSercice()` method.
 ![image](https://user-images.githubusercontent.com/52490308/235170015-faf69fab-9d05-42ef-9aef-1f040d46cc29.png)
 
+Implementation of the `IServiceInstaller`, with the example from the `ApplicationServices`.
+![image](https://user-images.githubusercontent.com/52490308/236482179-40622f56-42cc-416d-b6b6-63260dee7022.png)
 
 
 
