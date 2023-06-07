@@ -33,5 +33,5 @@ simply listen to the events of the `order-service` and track the revenue.
 
 A service that is responsible for the offerings of the shop, could give the admin user more control about what product is offered.
 Currently every product is automatically offered in the shop, if it has stock. With an ``offering-service`` this could change. Even
-if a product is in stock it does not need to be offered. With this feature it would also be esier to offer for different markets.
+if a product is in stock it does not need to be offered. With this feature it would also be easier to offer for different markets.
 Also the admin user could offer products for a limited time.
